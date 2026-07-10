@@ -1,0 +1,126 @@
+{
+  "ats_regressor": {
+    "mae": 3.5919500000000006,
+    "r2": 0.9450081618028612
+  },
+  "quality_classifier": {
+    "accuracy": 0.85,
+    "report": {
+      "Average": {
+        "precision": 0.7884615384615384,
+        "recall": 0.7454545454545455,
+        "f1-score": 0.7663551401869159,
+        "support": 110.0
+      },
+      "Excellent": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 10.0
+      },
+      "Good": {
+        "precision": 0.7465753424657534,
+        "recall": 0.9316239316239316,
+        "f1-score": 0.8288973384030418,
+        "support": 117.0
+      },
+      "Needs Improvement": {
+        "precision": 0.9933333333333333,
+        "recall": 0.9141104294478528,
+        "f1-score": 0.952076677316294,
+        "support": 163.0
+      },
+      "accuracy": 0.85,
+      "macro avg": {
+        "precision": 0.6320925535651563,
+        "recall": 0.6477972266315825,
+        "f1-score": 0.636832288976563,
+        "support": 400.0
+      },
+      "weighted avg": {
+        "precision": 0.8399835440814892,
+        "recall": 0.85,
+        "f1-score": 0.8411713810406815,
+        "support": 400.0
+      }
+    }
+  },
+  "role_classifier": {
+    "accuracy": 1.0,
+    "report": {
+      "Backend Developer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 36.0
+      },
+      "Business Analyst": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 47.0
+      },
+      "Cloud Engineer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 46.0
+      },
+      "Cybersecurity Analyst": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 35.0
+      },
+      "Data Scientist": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 55.0
+      },
+      "Frontend Developer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 35.0
+      },
+      "Full Stack Developer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 34.0
+      },
+      "ML Engineer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 34.0
+      },
+      "Software Engineer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 37.0
+      },
+      "UI/UX Designer": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 41.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 400.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 400.0
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "project": "ResumeIQ AI",
+  "theme_strategy": {
+    "theme": "Dark",
+    "archetype": "Hybrid: Archetype 4 (Swiss/Brutalist Data) + Archetype 5 (Luxury/Cinematic)",
+    "rationale": "For college professors/judges, the UI must balance strict, authoritative data visualization (ML Analytics) with premium, futuristic presentation (AI Insights). Avoids default purple-black tropes by utilizing a 'Deep Space' indigo base and optical glassmorphism."
+  },
+  "colors": {
+    "background": {
+      "base": "#05050A",
+      "surface": "#0C0C14",
+      "surface_elevated": "#14141F"
+    },
+    "borders": {
+      "subtle": "rgba(255, 255, 255, 0.08)",
+      "focus": "rgba(139, 92, 246, 0.4)",
+      "active": "rgba(59, 130, 246, 0.6)"
+    },
+    "typography": {
+      "primary": "#F3F4F6",
+      "secondary": "#9CA3AF",
+      "tertiary": "#6B7280",
+      "inverse": "#05050A"
+    },
+    "accents": {
+      "ml_zone": {
+        "primary": "#06B6D4",
+        "secondary": "#3B82F6",
+        "description": "Used for hard data, charts, ATS score, and Scikit-learn outputs. Strict, technical, cold."
+      },
+      "ai_zone": {
+        "primary": "#8B5CF6",
+        "secondary": "#D946EF",
+        "gradient": "linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%)",
+        "description": "Used for Gemini outputs, suggestions, and generative text. Magical, fluid, warm."
+      },
+      "utility": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "danger": "#EF4444"
+      }
+    }
+  },
+  "typography": {
+    "rules": {
+      "headings": {
+        "family": "Outfit, sans-serif",
+        "weight": "600-800",
+        "tracking": "tracking-tighter",
+        "usage": "Landing page heroes, section titles, major callouts."
+      },
+      "data_metrics": {
+        "family": "JetBrains Mono, monospace",
+        "weight": "400-600",
+        "tracking": "tracking-tight",
+        "usage": "ATS scores, skill percentages, confidence scores. (CRITICAL for ML aesthetic)"
+      },
+      "body": {
+        "family": "Manrope, sans-serif",
+        "weight": "400-500",
+        "tracking": "tracking-normal",
+        "usage": "General UI text, AI generated reviews, tables."
+      }
+    },
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl tracking-tighter leading-none font-bold",
+      "h2": "text-3xl md:text-4xl tracking-tight leading-tight font-semibold",
+      "h3": "text-xl md:text-2xl tracking-tight font-medium",
+      "data_large": "text-4xl font-mono tracking-tighter text-white",
+      "body": "text-base leading-relaxed text-gray-300",
+      "overline": "text-xs font-mono uppercase tracking-[0.2em] text-gray-500"
+    }
+  },
+  "layout_spacing": {
+    "grid_systems": {
+      "marketing_hero": {
+        "type": "Mode A (Tetris Grid)",
+        "classes": "grid grid-cols-1 md:grid-cols-12 gap-8",
+        "notes": "Asymmetrical layout. Deep negative space."
+      },
+      "dashboard_analytics": {
+        "type": "Mode B (Control Room)",
+        "classes": "grid grid-cols-1 md:grid-cols-4 lg:grid-cols-12 gap-4",
+        "notes": "Dense data view. Elements use h-full. Strict alignment."
+      }
+    },
+    "spacing_scale": {
+      "container_padding": "p-6 md:p-8",
+      "section_gap": "gap-20 md:gap-32",
+      "element_gap": "gap-4 md:gap-6"
+    }
+  },
+  "surface_strategies": {
+    "ml_cards": {
+      "name": "Grid Borders (Technical)",
+      "classes": "bg-[#0C0C14] border border-white/10 rounded-xl",
+      "notes": "No shadow. Sharp inner contrast. Focus on data."
+    },
+    "ai_cards": {
+      "name": "Crystal Glassmorphism",
+      "classes": "bg-[#1A1A24]/40 backdrop-blur-2xl border border-purple-500/20 rounded-2xl shadow-[0_8px_32px_rgba(139,92,246,0.1)]",
+      "notes": "Reserved strictly for Gemini Insights, Suggestions, and generative outputs."
+    },
+    "upload_zone": {
+      "name": "The Tracing Beam",
+      "classes": "relative overflow-hidden rounded-2xl border border-dashed border-white/20 bg-[#0C0C14]/50 hover:bg-[#0C0C14]",
+      "notes": "Must use framer-motion to create a scanning line effect on hover/drag."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-white text-black hover:bg-gray-200 font-medium rounded-full px-6 py-2 transition-transform active:scale-95",
+      "ai_action": "bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-500 hover:to-purple-500 text-white shadow-lg shadow-purple-500/25 rounded-full px-6 py-2 transition-all hover:-translate-y-0.5",
+      "outline": "border border-white/10 text-white hover:bg-white/5 rounded-full px-6 py-2"
+    },
+    "charts": {
+      "radar": "Recharts RadarChart for Skill Mapping. Stroke: #06B6D4, Fill: #06B6D4/20.",
+      "gauge": "Custom SVG or Recharts radial for ATS Score. Colors map from Red (0-40) -> Yellow (41-70) -> Green (71-100).",
+      "bar": "Recharts BarChart for Skill Categories. Use JetBrains Mono for axes."
+    },
+    "chips": {
+      "extracted": "bg-white/5 border border-white/10 text-gray-300 text-sm px-3 py-1 rounded-full",
+      "missing": "bg-red-500/10 border border-red-500/20 text-red-400 text-sm px-3 py-1 rounded-full"
+    }
+  },
+  "motion_interactions": {
+    "page_transitions": "Framer Motion: opacity 0 to 1, y: 10 to 0. Duration 0.4s easeOut.",
+    "hover_states": "Cards lift (-translate-y-1) and border-color brightens. Text color shifts to white.",
+    "ai_generation": "Use staggered text reveals (framer-motion staggerChildren) for AI reviews to mimic 'typing' or 'processing'.",
+    "upload_progress": "Smooth width transition on progress bar + optical pulse effect."
+  },
+  "icons_and_media": {
+    "library": "lucide-react",
+    "style": "Stroke width 1.5, use opacity to establish hierarchy (e.g., text-white/50 for secondary icons).",
+    "images": {
+      "hero_background": "CSS radial-gradient(circle at top, rgba(139,92,246,0.15) 0%, transparent 40%)",
+      "ml_texture": "CSS repeating-linear-gradient for subtle scanlines in the ML metrics background."
+    }
+  },
+  "pages": {
+    "landing": {
+      "hero": "H1 text-6xl. Two side-by-side floating cards in hero (Left: ML stats with charts, Right: AI generative text with glassmorphism) to instantly show judges the dual nature of the project.",
+      "features": "Bento grid (Tetris mode) showcasing 'Scikit-Learn ATS Engine' vs 'Gemini AI Reviewer'."
+    },
+    "dashboard": {
+      "layout": "Sticky Header (Glass). Top section: ML ATS Gauge & Confidence Score (Technical). Middle: Radar Charts. Bottom Section: Glowing Glassmorphic panel for AI Career Advice & Summary.",
+      "export": "PDF Download button must be prominent, using 'ai_action' button style."
+    }
+  },
+  "accessibility_and_testing": {
+    "testing_attributes": "All interactive elements MUST use data-testid (e.g., data-testid='upload-resume-dropzone', data-testid='ats-score-gauge').",
+    "contrast": "Ensure AI text on glass panels meets 4.5:1 ratio. Use text-shadow if needed.",
+    "reduced_motion": "Wrap framer-motion configs in useReducedMotion hooks where applicable."
+  },
+  "instructions_to_main_agent": "1. Initialize React + Tailwind + Framer Motion + Recharts + Lucide. 2. Install fonts (Outfit, JetBrains Mono, Manrope) via Google Fonts in index.html. 3. STRICTLY separate the aesthetic of ML modules (monospaced, strict borders, cyan/blue) from AI modules (sans-serif, glassmorphic, purple gradients) to highlight the distinct tech stacks for the college judges. 4. Do not use generic Shadcn cards for everything; follow the 'Surface Strategies' defined here."
+}

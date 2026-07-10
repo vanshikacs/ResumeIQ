@@ -1,0 +1,12 @@
+/* Component styles for ResumeIQ AI */
+.App {
+    min-height: 100vh;
+}
+
+.app-shell {
+    isolation: isolate;
+}
+
+#emergent-badge {
+    display: none !important;
+}
